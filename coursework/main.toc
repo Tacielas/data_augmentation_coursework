@@ -1,0 +1,31 @@
+\babel@toc {russian}{}\relax 
+\contentsline {chapter}{Введение}{4}{chapter*.1}%
+\contentsline {chapter}{\numberline {1.}Теоретические основы аугментации табличных данных}{6}{chapter.1}%
+\contentsline {section}{\numberline {1.1.\relax }Проблема малых обучающих выборок в табличной классификации}{6}{section.1.1}%
+\contentsline {section}{\numberline {1.2.\relax }Семейство SMOTE и его варианты}{7}{section.1.2}%
+\contentsline {section}{\numberline {1.3.\relax }Шумовая инъекция как базовый метод возмущения признаков}{9}{section.1.3}%
+\contentsline {section}{\numberline {1.4.\relax }Статистические генераторы: гауссова копула}{11}{section.1.4}%
+\contentsline {section}{\numberline {1.5.\relax }Генеративно-состязательные сети для табличных данных}{13}{section.1.5}%
+\contentsline {section}{\numberline {1.6.\relax }Контрольные стратегии: обучение без аугментации, добавление реальных данных, случайное дублирование}{15}{section.1.6}%
+\contentsline {section}{\numberline {1.7.\relax }Метрики качества и статистическая оценка парных различий}{17}{section.1.7}%
+\contentsline {section}{\numberline {1.8.\relax }Обзор эмпирических результатов и формулировка гипотез}{19}{section.1.8}%
+\contentsline {chapter}{\numberline {2.}Дизайн эксперимента и методика исследования}{23}{chapter.2}%
+\contentsline {section}{\numberline {2.1.\relax }Датасеты и проверка качества данных}{23}{section.2.1}%
+\contentsline {section}{\numberline {2.2.\relax }Схема разбиения, базовая выборка и коэффициенты аугментации}{25}{section.2.2}%
+\contentsline {section}{\numberline {2.3.\relax }Экспериментальные группы и объём вычислений}{27}{section.2.3}%
+\contentsline {section}{\numberline {2.4.\relax }Предобработка признаков и фиксированные гиперпараметры моделей}{30}{section.2.4}%
+\contentsline {section}{\numberline {2.5.\relax }Настройки генераторов и формирование пулов синтетических объектов}{32}{section.2.5}%
+\contentsline {section}{\numberline {2.6.\relax }Контроль корректности и воспроизводимость эксперимента}{35}{section.2.6}%
+\contentsline {section}{\numberline {2.7.\relax }Процедура статистического анализа}{37}{section.2.7}%
+\contentsline {chapter}{\numberline {3.}Результаты эксперимента и их обсуждение}{40}{chapter.3}%
+\contentsline {section}{\numberline {3.1.\relax }Объём эксперимента и базовая картина качества}{40}{section.3.1}%
+\contentsline {section}{\numberline {3.2.\relax }Аугментация в среднем не помогает: различие между методами — в степени вреда}{42}{section.3.2}%
+\contentsline {section}{\numberline {3.3.\relax }Единственное исключение: SMOTE в узких условиях}{45}{section.3.3}%
+\contentsline {section}{\numberline {3.4.\relax }Механизм вреда: что делают гауссова копула и CTGAN}{47}{section.3.4}%
+\contentsline {section}{\numberline {3.5.\relax }Когда метод может быть предпочтён: характеристики датасета}{50}{section.3.5}%
+\contentsline {section}{\numberline {3.6.\relax }Вероятность выигрыша, а не средний эффект}{53}{section.3.6}%
+\contentsline {section}{\numberline {3.7.\relax }Стоимость и выбор метода}{56}{section.3.7}%
+\contentsline {section}{\numberline {3.8.\relax }Ограничения и что они меняют в рекомендации}{58}{section.3.8}%
+\contentsline {section}{\numberline {3.9.\relax }Практическое правило выбора}{61}{section.3.9}%
+\contentsline {chapter}{Заключение}{64}{chapter*.11}%
+\contentsline {chapter}{Библиографический список}{68}{chapter*.12}%
